@@ -1,0 +1,10 @@
+/* Type Normal */
+
+@import url("../../type.css");
+
+:root {
+    --couleur: #95956a; /* boutons, barres, bordures */
+    --fonce: #52523a;   /* debut du degrade de la banniere */
+    --titre: #777755;   /* nom des creatures */
+    --clair: #f4f4ed;   /* fond des images et du conseil */
+}

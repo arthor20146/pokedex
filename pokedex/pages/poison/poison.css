@@ -1,0 +1,10 @@
+/* Type Poison */
+
+@import url("../../type.css");
+
+:root {
+    --couleur: #a040a0; /* boutons, barres, bordures */
+    --fonce: #582358;   /* debut du degrade de la banniere */
+    --titre: #a040a0;   /* nom des creatures */
+    --clair: #f3e6f3;   /* fond des images et du conseil */
+}

@@ -1,0 +1,10 @@
+/* Type Sol */
+
+@import url("../../type.css");
+
+:root {
+    --couleur: #ac9041; /* boutons, barres, bordures */
+    --fonce: #5f4f24;   /* debut du degrade de la banniere */
+    --titre: #8a7334;   /* nom des creatures */
+    --clair: #f8f3e8;   /* fond des images et du conseil */
+}

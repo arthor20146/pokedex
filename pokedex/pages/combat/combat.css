@@ -1,0 +1,10 @@
+/* Type Combat */
+
+@import url("../../type.css");
+
+:root {
+    --couleur: #c03028; /* boutons, barres, bordures */
+    --fonce: #6a1a16;   /* debut du degrade de la banniere */
+    --titre: #c03028;   /* nom des creatures */
+    --clair: #f7e4e3;   /* fond des images et du conseil */
+}

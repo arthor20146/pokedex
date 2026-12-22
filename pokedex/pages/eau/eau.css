@@ -1,0 +1,10 @@
+/* Type Eau */
+
+@import url("../../type.css");
+
+:root {
+    --couleur: #6890f0; /* boutons, barres, bordures */
+    --fonce: #394f84;   /* debut du degrade de la banniere */
+    --titre: #5373c0;   /* nom des creatures */
+    --clair: #ebf1fd;   /* fond des images et du conseil */
+}

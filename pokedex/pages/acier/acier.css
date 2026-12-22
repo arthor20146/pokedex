@@ -1,0 +1,10 @@
+/* Type Acier */
+
+@import url("../../type.css");
+
+:root {
+    --couleur: #8585a0; /* boutons, barres, bordures */
+    --fonce: #494958;   /* debut du degrade de la banniere */
+    --titre: #73738b;   /* nom des creatures */
+    --clair: #efeff3;   /* fond des images et du conseil */
+}

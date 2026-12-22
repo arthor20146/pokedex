@@ -1,0 +1,10 @@
+/* Type Insecte */
+
+@import url("../../type.css");
+
+:root {
+    --couleur: #8a9910; /* boutons, barres, bordures */
+    --fonce: #4c5409;   /* debut du degrade de la banniere */
+    --titre: #717d0d;   /* nom des creatures */
+    --clair: #f0f2e0;   /* fond des images et du conseil */
+}

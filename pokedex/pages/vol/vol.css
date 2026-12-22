@@ -1,0 +1,10 @@
+/* Type Vol */
+
+@import url("../../type.css");
+
+:root {
+    --couleur: #8870d0; /* boutons, barres, bordures */
+    --fonce: #4b3e72;   /* debut du degrade de la banniere */
+    --titre: #7d67c0;   /* nom des creatures */
+    --clair: #f0ecf9;   /* fond des images et du conseil */
+}

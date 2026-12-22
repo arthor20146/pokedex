@@ -1,0 +1,10 @@
+/* Type Feu */
+
+@import url("../../type.css");
+
+:root {
+    --couleur: #f07832; /* boutons, barres, bordures */
+    --fonce: #a93226;   /* debut du degrade de la banniere */
+    --titre: #c94d24;   /* nom des creatures */
+    --clair: #fff0e8;   /* fond des images et du conseil */
+}

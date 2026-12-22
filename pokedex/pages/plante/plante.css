@@ -1,0 +1,10 @@
+/* Type Plante */
+
+@import url("../../type.css");
+
+:root {
+    --couleur: #62a341; /* boutons, barres, bordures */
+    --fonce: #365a24;   /* debut du degrade de la banniere */
+    --titre: #4f8334;   /* nom des creatures */
+    --clair: #edf8e8;   /* fond des images et du conseil */
+}

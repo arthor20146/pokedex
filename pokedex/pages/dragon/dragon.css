@@ -1,0 +1,10 @@
+/* Type Dragon */
+
+@import url("../../type.css");
+
+:root {
+    --couleur: #6030d8; /* boutons, barres, bordures */
+    --fonce: #351a77;   /* debut du degrade de la banniere */
+    --titre: #6030d8;   /* nom des creatures */
+    --clair: #eae4fa;   /* fond des images et du conseil */
+}

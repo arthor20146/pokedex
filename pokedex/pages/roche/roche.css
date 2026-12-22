@@ -1,0 +1,10 @@
+/* Type Roche */
+
+@import url("../../type.css");
+
+:root {
+    --couleur: #9c8528; /* boutons, barres, bordures */
+    --fonce: #564916;   /* debut du degrade de la banniere */
+    --titre: #877323;   /* nom des creatures */
+    --clair: #f2efe3;   /* fond des images et du conseil */
+}

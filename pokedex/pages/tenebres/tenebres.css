@@ -1,0 +1,10 @@
+/* Type Ténèbres */
+
+@import url("../../type.css");
+
+:root {
+    --couleur: #705848; /* boutons, barres, bordures */
+    --fonce: #3e3028;   /* debut du degrade de la banniere */
+    --titre: #705848;   /* nom des creatures */
+    --clair: #ece9e7;   /* fond des images et du conseil */
+}

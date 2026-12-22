@@ -1,0 +1,10 @@
+/* Type Psy */
+
+@import url("../../type.css");
+
+:root {
+    --couleur: #e84878; /* boutons, barres, bordures */
+    --fonce: #802842;   /* debut du degrade de la banniere */
+    --titre: #ce406a;   /* nom des creatures */
+    --clair: #fce7ed;   /* fond des images et du conseil */
+}

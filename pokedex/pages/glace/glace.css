@@ -1,0 +1,10 @@
+/* Type Glace */
+
+@import url("../../type.css");
+
+:root {
+    --couleur: #499fa0; /* boutons, barres, bordures */
+    --fonce: #285758;   /* debut du degrade de la banniere */
+    --titre: #3b8080;   /* nom des creatures */
+    --clair: #e9f7f7;   /* fond des images et du conseil */
+}

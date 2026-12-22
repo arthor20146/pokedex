@@ -1,0 +1,10 @@
+/* Type Fée */
+
+@import url("../../type.css");
+
+:root {
+    --couleur: #d5768e; /* boutons, barres, bordures */
+    --fonce: #75414e;   /* debut du degrade de la banniere */
+    --titre: #aa5e72;   /* nom des creatures */
+    --clair: #faedf1;   /* fond des images et du conseil */
+}

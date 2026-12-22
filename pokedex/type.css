@@ -1,0 +1,177 @@
+/* Style commun a toutes les pages de types.
+   Les couleurs viennent du CSS de chaque type (ex : pages/feu/feu.css). */
+
+/* STYLE GENERAL */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f5f9;
+    color: #252b42;
+}
+
+/* MENU DE NAVIGATION */
+header {
+    background-color: #202943;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: white;
+    margin: 0 0 20px 0;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 9px 13px;
+    border-radius: 20px;
+    background-color: #35415f;
+    font-size: 14px;
+}
+
+nav a:hover {
+    background-color: var(--couleur);
+}
+
+nav a.active {
+    background-color: var(--couleur);
+    font-weight: bold;
+}
+
+/* BANNIERE */
+.banner {
+    background: linear-gradient(120deg, var(--fonce), var(--couleur));
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.banner h2 {
+    font-size: 42px;
+    margin: 0 0 15px 0;
+}
+
+.banner p {
+    font-size: 18px;
+}
+
+/* CONTENU PRINCIPAL */
+main {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.creatures {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+/* CARTE CREATURE */
+.card {
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px #00000015;
+    padding-bottom: 20px;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    background-color: var(--clair);
+    padding: 15px;
+}
+
+.card h3 {
+    text-align: center;
+    color: var(--titre);
+    font-size: 23px;
+}
+
+.description {
+    padding: 0 20px;
+    min-height: 60px;
+    text-align: center;
+}
+
+.stats {
+    padding: 10px 20px;
+}
+
+.stat {
+    margin-bottom: 12px;
+}
+
+.stat-label {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.bar {
+    height: 10px;
+    background-color: #eeeeee;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    background-color: var(--couleur);
+    border-radius: 10px;
+}
+
+/* ENCADRE CONSEIL */
+.tip {
+    background-color: var(--clair);
+    border-left: 5px solid var(--couleur);
+    padding: 20px;
+    margin-top: 40px;
+    border-radius: 8px;
+}
+
+/* BOUTON RETOUR */
+.back {
+    display: block;
+    width: fit-content;
+    margin: 35px auto;
+    padding: 13px 25px;
+    background-color: #202943;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+.back:hover {
+    background-color: var(--couleur);
+}
+
+/* PIED DE PAGE */
+footer {
+    background-color: #202943;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
