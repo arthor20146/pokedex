@@ -1,0 +1,24 @@
+/* ===== Page du type : glace ===== */
+
+@import url("../style.css");
+
+:root {
+    --couleur: #58BFC0;
+    --texte: #1B2333;
+    --fond: #E8F6F6;
+}
+
+body {
+    background: var(--fond);
+}
+
+header,
+footer {
+    background: var(--couleur);
+    color: var(--texte);
+}
+
+h2 {
+    padding-bottom: 10px;
+    border-bottom: 4px solid var(--couleur);
+}

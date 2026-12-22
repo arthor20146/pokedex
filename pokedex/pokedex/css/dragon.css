@@ -1,0 +1,24 @@
+/* ===== Page du type : dragon ===== */
+
+@import url("../style.css");
+
+:root {
+    --couleur: #6030D8;
+    --texte: #FFFFFF;
+    --fond: #E9E2FA;
+}
+
+body {
+    background: var(--fond);
+}
+
+header,
+footer {
+    background: var(--couleur);
+    color: var(--texte);
+}
+
+h2 {
+    padding-bottom: 10px;
+    border-bottom: 4px solid var(--couleur);
+}

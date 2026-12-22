@@ -1,0 +1,24 @@
+/* ===== Page du type : normal ===== */
+
+@import url("../style.css");
+
+:root {
+    --couleur: #A8A878;
+    --texte: #1B2333;
+    --fond: #F3F3EC;
+}
+
+body {
+    background: var(--fond);
+}
+
+header,
+footer {
+    background: var(--couleur);
+    color: var(--texte);
+}
+
+h2 {
+    padding-bottom: 10px;
+    border-bottom: 4px solid var(--couleur);
+}
